@@ -1,0 +1,19 @@
+[project]
+name = "f1-strategy-lab"
+version = "1.0.0"
+description = "Formula 1 race strategy optimiser and safety car simulator, built with Streamlit."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B905"]
