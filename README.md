@@ -11,6 +11,12 @@ F1 Strategy Lab models tyre wear, fuel burn and pit stop losses lap by lap. It s
 0 to 3 stop strategy to find the exact best pit laps. Then it replays the race thousands of times with
 random safety cars to show which plan is the safest bet, not just the fastest on paper.
 
+![Best strategies](docs/screenshots/best-strategies.png)
+
+| Safety car simulation | Race pace |
+|---|---|
+| ![Safety car simulation](docs/screenshots/safety-car.png) | ![Race pace](docs/screenshots/race-pace.png) |
+
 ## Features
 
 - **Optimal strategy search.** Dynamic programming finds the exact best pit laps for every legal compound
@@ -91,6 +97,7 @@ the plan. A stop under the safety car costs 45% of a normal one.
 │   └── charts.py           # Plotly figures
 ├── models/                 # Pre-trained model + label encoders (scikit-learn 1.6.1)
 ├── tests/                  # pytest suite
+├── docs/screenshots/       # README images
 └── .github/workflows/      # CI: lint + tests on every push
 ```
 
